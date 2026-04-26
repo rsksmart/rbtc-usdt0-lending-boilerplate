@@ -1,14 +1,15 @@
-export const CONTRACT_ADDRESSES = {
-  LENDING_POOL:
-    import.meta.env.VITE_LENDING_POOL_ADDRESS ||
-    "0xC09Fe81b40DB2a013017bc2BcFfc718A25C45Cd3",
-  USDT0:
-    import.meta.env.VITE_USDT0_ADDRESS ||
-    "0xf7F1Fe4c7dea6401Ae4e486502832782247E7A0f",
-  ORACLE:
-    import.meta.env.VITE_ORACLE_ADDRESS ||
-    "0xf9C3D70C33CBa0be571df7B9E3f0697C8ef40d69",
-} as const;
+export const LENDING_POOL_ADDRESS =
+  (import.meta.env.VITE_LENDING_POOL_ADDRESS as `0x${string}`) ||
+  '0x65eB9d654c7170bD2b1fB1070437DF5CC5E8da01';
+
+export const USDT0_ADDRESS =
+  (import.meta.env.VITE_USDT0_ADDRESS as `0x${string}`) ||
+  '0xad28C3C13a14baFD41B38633E4dE5f71F56C2FA5';
+
+/** Optional: used by tooling or future UI that reads oracle address */
+export const ORACLE_ADDRESS =
+  (import.meta.env.VITE_ORACLE_ADDRESS as `0x${string}`) ||
+  '0xf9C3D70C33CBa0be571df7B9E3f0697C8ef40d69';
 
 export const USDT0_DECIMALS = 6;
 export const RBTC_DECIMALS = 18;
