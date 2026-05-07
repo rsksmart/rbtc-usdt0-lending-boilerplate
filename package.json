@@ -10,16 +10,24 @@
   "scripts": {
     "build": "hardhat compile",
     "demo": "hardhat run scripts/demo.js",
+    "demo:testnet": "hardhat run scripts/demo-testnet.js",
     "local": "hardhat node",
-    "test": "hardhat test"
+    "test": "hardhat test",
+    "ignition:deploy": "hardhat ignition deploy ignition/modules/LendingPool.ts"
   },
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^7.0.0",
-    "dotenv": "^17.2.3",
-    "hardhat": "^3.1.12"
+    "@nomicfoundation/hardhat-ignition": "^3.0.6",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.1",
+    "@types/chai": "^4.3.16",
+    "@types/mocha": "^10.0.7",
+    "@types/node": "^22.19.3",
+    "hardhat": "^3.1.0",
+    "typescript": "~5.8.0",
+    "viem": "^2.43.2"
   },
   "dependencies": {
-    "@openzeppelin/contracts": "4.9.6",
+    "@openzeppelin/contracts": "^5.4.0",
+    "dotenv": "^17.2.3",
     "form-data": "^4.0.5",
     "node-telegram-bot-api": "^0.67.0"
   }

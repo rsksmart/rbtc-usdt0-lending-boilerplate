@@ -32,7 +32,7 @@ contract LendingPool is Ownable, ReentrancyGuard {
     event OracleUpdated(address indexed newOracle);
     event LtvUpdated(uint256 newLtvBps);
 
-    constructor(address _usdt0, address _oracle, uint256 _ltvBps) Ownable() {
+    constructor(address _usdt0, address _oracle, uint256 _ltvBps) Ownable(msg.sender) {
         require(_usdt0 != address(0), "USDT0_0");
         require(_oracle != address(0), "ORACLE_0");
         require(_ltvBps > 0 && _ltvBps <= 9500, "LTV_RANGE");
